@@ -1,0 +1,17 @@
+run,dataset,method,n,optimal_rate,feasible_rate,infeasible_rate,unknown_rate
+dp,Adult,exact,5,1.0,0.0,0.0,0.0
+dp,Adult,exact_fair,20,0.0,1.0,0.0,0.0
+dp,German,exact,5,0.0,1.0,0.0,0.0
+dp,German,exact_fair,20,0.0,1.0,0.0,0.0
+dp,COMPAS,exact,5,1.0,0.0,0.0,0.0
+dp,COMPAS,exact_fair,20,1.0,0.0,0.0,0.0
+dp,Bank,exact,5,1.0,0.0,0.0,0.0
+dp,Bank,exact_fair,20,0.15,0.85,0.0,0.0
+eo,Adult,exact,5,1.0,0.0,0.0,0.0
+eo,Adult,exact_fair,20,0.8,0.2,0.0,0.0
+eo,German,exact,5,0.0,1.0,0.0,0.0
+eo,German,exact_fair,20,0.0,1.0,0.0,0.0
+eo,COMPAS,exact,5,1.0,0.0,0.0,0.0
+eo,COMPAS,exact_fair,20,1.0,0.0,0.0,0.0
+eo,Bank,exact,5,1.0,0.0,0.0,0.0
+eo,Bank,exact_fair,20,0.4,0.0,0.6,0.0

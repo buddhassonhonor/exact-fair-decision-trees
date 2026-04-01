@@ -1,0 +1,9 @@
+dataset,method,2,4
+adult_income,exact,10,0
+adult_income,exact_fair,10,0
+bank_marketing,exact,10,0
+bank_marketing,exact_fair,10,0
+compas_two_year,exact,5,5
+compas_two_year,exact_fair,9,1
+german_credit,exact,10,0
+german_credit,exact_fair,10,0

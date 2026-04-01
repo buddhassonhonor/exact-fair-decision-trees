@@ -1,0 +1,14 @@
+*
+!.gitignore
+!README.md
+!requirements.txt
+!experiment/
+!experiment/**
+!figures/
+!figures/**
+
+experiment/__pycache__/
+experiment/**/*.pyc
+experiment/outputs/run_main_d3_dp_s10_fixed/
+experiment/outputs/run_main_d3_eo_s10/
+experiment/outputs/run_main_d3_eo_s10_fixed/

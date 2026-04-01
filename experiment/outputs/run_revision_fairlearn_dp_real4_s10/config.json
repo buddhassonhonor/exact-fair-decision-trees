@@ -1,0 +1,31 @@
+{
+  "run_id": "run_revision_fairlearn_dp_real4_s10",
+  "datasets": [
+    "adult_income",
+    "german_credit",
+    "compas_two_year",
+    "bank_marketing"
+  ],
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "n_train_cap": 300,
+  "n_test_cap": 2000,
+  "max_features": 20,
+  "eps_grid": [
+    0.05,
+    0.1,
+    0.2,
+    0.3
+  ],
+  "fairness_metric": "dp"
+}

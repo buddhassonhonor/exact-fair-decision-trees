@@ -1,0 +1,21 @@
+{
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "depths": [
+    2,
+    3
+  ],
+  "eps_grid": [
+    0.05
+  ],
+  "n_train_cap": 600,
+  "n_test_cap": 2000,
+  "time_limit_s": 5.0,
+  "d_noise": 10,
+  "max_features": 20,
+  "fairness_mode": "global",
+  "fairness_metric": "dp"
+}

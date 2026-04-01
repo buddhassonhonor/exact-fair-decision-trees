@@ -1,0 +1,9 @@
+run,dataset,exact_opt,exact_feas,fair_opt,fair_feas,fair_infeas
+dp,Adult,1.0,0.0,0.0,1.0,0.0
+dp,German,0.0,1.0,0.0,1.0,0.0
+dp,COMPAS,1.0,0.0,1.0,0.0,0.0
+dp,Bank,1.0,0.0,0.1,0.9,0.0
+eo,Adult,1.0,0.0,1.0,0.0,0.0
+eo,German,0.0,1.0,0.0,1.0,0.0
+eo,COMPAS,1.0,0.0,1.0,0.0,0.0
+eo,Bank,1.0,0.0,0.6,0.0,0.4

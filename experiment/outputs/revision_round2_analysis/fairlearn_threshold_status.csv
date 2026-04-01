@@ -1,0 +1,9 @@
+run,dataset,threshold_success_rate,threshold_fallback_rate
+dp,Adult,1.0,0.0
+dp,German,1.0,0.0
+dp,COMPAS,1.0,0.0
+dp,Bank,0.6,0.4
+eo,Adult,1.0,0.0
+eo,German,1.0,0.0
+eo,COMPAS,1.0,0.0
+eo,Bank,0.6,0.4
